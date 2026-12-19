@@ -8,7 +8,7 @@ import {P,groups,cats,collections,looks,colors,sizes,best,markets,match,combine,
 // A Pages export bundles the media for deployment under any repository path.
 declare global { interface Window { centeMedia?:Record<string,string> } }
 const embedded=typeof window==='undefined'?undefined:window.centeMedia
-const asset=(name:string)=>embedded?.[name]??('/a/'+name)
+const asset=(name:string)=>embedded?.[name]??('a/'+name)
 const ids=P.map(p=>p.id),img=(k:string)=>asset(k+'.webp'),front=(id:number,c=0)=>(c?'alt':'p')+id
 const shop=(s='Shop All')=>'?shop='+encodeURIComponent(s),product=(id:number,c=0)=>'?product='+id+'&colour='+c
 const stories=[
@@ -112,8 +112,8 @@ function Hero(){
    <img src={img('atelier-wide')} fetchPriority="high" alt="Chocolate wool, ivory ribbing and a burgundy collar in the CÉNTE autumn campaign"/>
   </picture>
   {collections.map((t,n)=><picture key={t} className={i===n+1?'active':''}>
-   <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcSet={asset('mob'+n+'.avif')}/><source media="(max-aspect-ratio: 4/5)" srcSet={img('mob'+n)}/>
-   {!n&&<source type="image/avif" srcSet={asset("hero0.avif")}/>}
+   <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcSet={asset('mob'+n+'.avif')}/><source media="(max-aspect-ratio: 4/5)" srcSet={img('mob'+n)}/>
+   {!n&&<source type="image/webp" srcSet={asset("hero0.avif")}/>}
    <img src={img('hero'+n)} fetchPriority="low" alt={['Two models wearing the Arc tee and washed hoodie on sunlit concrete terraces','Boxy cotton tee on the terrace','Off Duty on the coastal road'][n]}/></picture>)}
  </div>
  <div className="campaign" key={i} aria-live="polite">

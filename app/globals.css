@@ -301,3 +301,6 @@ button.signinStrip:hover{border-color:#06f;color:#06f}
 .gate{position:fixed;inset:0;background:#0007;z-index:80;display:flex;align-items:center;justify-content:center;padding:18px;animation:fade .3s}
 .gateCard{background:#fff;width:min(420px,100%);padding:28px;animation:enter .35s var(--ease)}
 .gateCard h3{text-transform:uppercase;margin-bottom:8px}.gateCard p{margin:0 0 18px;color:#555}.gateGuest{width:100%;min-height:49px;border:1px solid #111;text-transform:uppercase;font-size:13px;margin-top:10px}.gateCard .under{display:block;margin:16px auto 0}
+
+/* image-fix: keep editorial and hero images above tile backgrounds */
+.editor img{z-index:0}.editor:after{z-index:1}.editor>span{position:relative;z-index:2}.heroBg img{height:100%}
