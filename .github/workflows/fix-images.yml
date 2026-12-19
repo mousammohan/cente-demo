@@ -1,0 +1,40 @@
+name: Fix images and redeploy
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch image sources and stacking
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          style = '<style id="image-fix">.editor img{z-index:0!important}.editor:after{z-index:1!important}.editor>span{position:relative;z-index:2}.heroBg img{height:100%!important}.heroBg picture.active{opacity:1!important}</style>'
+          p = pathlib.Path('index.html')
+          s = p.read_text()
+          s = s.replace('.avif`', '.webp`')
+          s = s.replace('"image/avif"', '"image/webp"')
+          s = s.replace('"/a/"+', '"a/"+')
+          if 'id="image-fix"' not in s:
+              s = s.replace('</head>', style + '</head>', 1)
+          p.write_text(s)
+          p = pathlib.Path('app/Store.tsx')
+          s = p.read_text()
+          s = s.replace('.avif`', '.webp`').replace('"image/avif"', '"image/webp"').replace("'/a/'+name", "'a/'+name")
+          p.write_text(s)
+          p = pathlib.Path('app/globals.css')
+          s = p.read_text()
+          if 'image-fix' not in s:
+              s += '\n/* image-fix: keep editorial and hero images above tile backgrounds */\n.editor img{z-index:0}.editor:after{z-index:1}.editor>span{position:relative;z-index:2}.heroBg img{height:100%}\n'
+          p.write_text(s)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html app/Store.tsx app/globals.css
+          git diff --cached --quiet || git commit -m 'Fix broken hero and editorial images'
+          git push
