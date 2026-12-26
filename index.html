@@ -1068,6 +1068,75 @@ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px
  #Filters .filters label.sizeBox{height:44px}
  .drawerHead h3{font-size:20px}
 }
+
+/* matching set drawer Option 2 Editorial Hero 27 Dec */
+#Set{width:min(460px,100vw);background:#f5f1e8;box-shadow:-24px 0 60px #00000014}
+#Set::backdrop{background:#11111159;backdrop-filter:blur(2px)}
+.setDrawer{height:100%;overflow:auto;overscroll-behavior:contain;background:#f5f1e8;color:#111}
+.setHero{position:relative;height:clamp(250px,38dvh,345px);overflow:hidden;background:#222;flex-shrink:0}
+.setHero>img{position:absolute;inset:0;height:100%;object-position:50% 18%}
+.setHero:after{content:'';position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(transparent,#000000b8)}
+.setHeroClose{position:absolute;z-index:2;top:16px;right:16px;width:42px;height:42px;border-radius:50%;background:#fff;color:#111;box-shadow:0 4px 18px #0003}
+.setHeroClose svg{width:19px;height:19px}
+.setHeroText{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;color:#fff}
+.setEyebrow{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:6px 12px;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin-bottom:9px}
+.setHeroText h3{font-size:clamp(30px,8vw,40px);font-weight:800;letter-spacing:-.045em;line-height:.95;text-transform:uppercase}
+.setBody{padding:18px 18px max(22px,env(safe-area-inset-bottom))}
+.setCard{display:grid;grid-template-columns:92px 1fr;gap:15px;background:#fff;border-radius:18px;padding:14px;margin-bottom:14px;box-shadow:0 1px 0 #00000008}
+.setCard>img{width:92px;height:118px;object-fit:cover;border-radius:4px;background:#eee}
+.setCardMain{min-width:0}
+.setNum{font-size:11px;color:#a39a8b;font-weight:600;letter-spacing:.08em;margin-bottom:4px}
+.setNameRow{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.setNameRow h4{margin:0;font-size:15px;line-height:1.15;letter-spacing:-.035em;font-weight:750}
+.setNameRow span{font-size:14px;font-weight:600;white-space:nowrap}
+.setChips{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0 10px}
+.setChip{min-width:40px;height:33px;padding:0 11px;border:1px solid #d9d9d9;border-radius:8px;background:#fff;font-size:13px;font-weight:600;transition:background .18s,color .18s,border-color .18s,transform .18s}
+.setChip:hover{border-color:#111}
+.setChip:active{transform:scale(.96)}
+.setChip[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+.setColour{font-size:12.5px;color:#8b8b8b;letter-spacing:-.01em}
+.setTotal{display:flex;align-items:baseline;justify-content:space-between;padding:8px 2px 20px}
+.setTotal span{font-size:11px;font-weight:600;letter-spacing:.18em;color:#8a8172;text-transform:uppercase}
+.setTotal strong{font-size:27px;letter-spacing:-.05em}
+.setAdd{width:100%;height:56px;border-radius:999px;background:#111;color:#fff;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;transition:opacity .2s,transform .2s}
+.setAdd:hover{opacity:.88}.setAdd:active{transform:scale(.99)}
+.setBody .err{min-height:18px;margin:9px 0 0;text-align:center;font-size:12.5px;color:#8a1f1f}
+@media(max-width:760px){#Set{width:100vw}.setBody{padding-inline:16px}.setCard{grid-template-columns:86px 1fr;gap:13px;padding:13px}.setCard>img{width:86px;height:112px}.setNameRow h4{font-size:14.5px}}
+
+/* hamburger menu Option 1 Giant Type 27 Dec: MENU header, no filter footer */
+#Menu{background:#fff}
+.giantMenu{height:100%;overflow:auto;overscroll-behavior:contain;background:#fff;color:#111;display:flex;flex-direction:column}
+.giantStrip{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3px;height:clamp(190px,30dvh,295px);flex-shrink:0}
+.giantStrip img{height:100%;width:100%;object-fit:cover}
+.giantHead{display:flex;align-items:center;justify-content:space-between;padding:20px 22px 6px}
+.giantHead span{font-size:15px;font-weight:800;letter-spacing:.32em;text-transform:uppercase}
+.giantHead button{width:42px;height:42px;color:#111}
+.giantHead button svg{width:24px;height:24px;stroke-width:1.4}
+.giantNav{padding:6px 22px max(28px,env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.giantNav a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;font-size:clamp(37px,11.2vw,58px);font-weight:800;line-height:1.02;letter-spacing:-.045em;text-transform:uppercase;color:#111;white-space:nowrap;transition:opacity .2s,transform .25s}
+.giantNav a i{font-style:normal;font-size:.52em;font-weight:400;letter-spacing:0;transition:transform .25s}
+.giantNav a:hover i{transform:translateX(6px)}
+.giantNav a:active{opacity:.55}
+.giantNav a.grey{color:#c4c4c4}
+@media(min-width:761px){.giantHead,.giantNav{padding-inline:42px}.giantNav a{font-size:64px;padding-block:15px}}
+
+/* menu search + cart suggestions 27 Dec */
+.giantNav a{width:100%;text-align:left}
+.giantSearch{margin:10px 22px 4px;display:flex;align-items:center;gap:10px;background:#f3f3f3;border-radius:999px;padding:0 18px;height:50px}
+.giantSearch svg{width:19px;height:19px;flex:none;color:#555}
+.giantSearch input{flex:1;min-width:0;border:0;background:none;outline:none;font-size:16px;color:#111}
+.giantSearch input::placeholder{color:#9a9a9a}
+@media(min-width:761px){.giantSearch{margin-inline:42px}}
+#Bag .cartSuggest{padding:24px 0 8px}
+#Bag .cartSuggest h4{margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+#Bag .cartSuggestRail{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
+#Bag .cartSuggestRail::-webkit-scrollbar{display:none}
+#Bag .cartSuggestCard{flex:0 0 128px}
+#Bag .cartSuggestCard img{width:128px;height:160px;object-fit:cover;background:#f3f3f3}
+#Bag .cartSuggestCard b{display:block;margin-top:9px;font-size:12px;line-height:1.25;letter-spacing:.01em;text-transform:uppercase}
+#Bag .cartSuggestCard span{display:block;margin-top:3px;font-size:12px;color:#777}
+#Bag .cartSuggestAdd{margin-top:9px;width:100%;height:36px;border:1px solid #111;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,color .2s}
+#Bag .cartSuggestAdd:hover{background:#111;color:#fff}
 </style>
 </head>
 <body>
@@ -1320,8 +1389,19 @@ function productHTML(){
 }
 function cartCount(){return state.cart.reduce(function(t,l){return t+l.qty;},0);}
 function cartTotal(){return state.cart.reduce(function(t,l){return t+PRODUCTS[l.i].price*l.qty;},0);}
+function cartSuggestHTML(){
+ var inCart={};state.cart.forEach(function(l){inCart[l.i]=true;});
+ var picks=[5,7,3,1,8,0,4,11,2,6,9].filter(function(i){return !inCart[i]&&!PRODUCTS[i].soldOut;}).slice(0,3);
+ if(!picks.length)return "";
+ return '<section class="cartSuggest"><h4>Complete the look</h4><div class="cartSuggestRail">'
+ +picks.map(function(i){var p=PRODUCTS[i];
+   return '<article class="cartSuggestCard"><a href="#" data-act="product" data-i="'+i+'">'+img(MEDIA[i].main,p.name)+'</a>'
+   +'<b>'+esc(p.name)+'</b><span>'+money(p.price)+'</span>'
+   +'<button type="button" class="cartSuggestAdd" data-act="cart-suggest" data-i="'+i+'">Add +</button></article>';}).join("")
+ +'</div></section>';
+}
 function cartLinesHTML(checkout,quiet){
- if(!state.cart.length)return '<div class="empty"><h3>Your bag is empty</h3><a href="#" class="black" data-act="coll" data-coll="shop-all">Shop now</a></div>';
+ if(!state.cart.length)return '<div class="empty"><h3>Your bag is empty</h3><a href="#" class="black" data-act="coll" data-coll="shop-all">Shop now</a></div>'+cartSuggestHTML();
  var lines=state.cart.map(function(l,idx){var p=PRODUCTS[l.i];
   var just=state.lastAdded===(l.i+'|'+l.color+'|'+l.size);
   return '<div class="bagLine'+(just?' just-added':'')+'" style="--delay:'+(idx*65)+'ms"><a href="#" data-act="product" data-i="'+l.i+'">'+img(MEDIA[l.i].main,p.name)+'</a><div>'
@@ -1330,7 +1410,7 @@ function cartLinesHTML(checkout,quiet){
   +(checkout?"":'<div class="row"><div class="counter"><button type="button" aria-label="Decrease quantity" data-act="cart-qty" data-idx="'+idx+'" data-d="-1">−</button><span>'+l.qty+'</span><button type="button" aria-label="Increase quantity" data-act="cart-qty" data-idx="'+idx+'" data-d="1">+</button></div><a class="under" href="#" data-act="cart-remove" data-idx="'+idx+'">Remove</a></div>')
   +(checkout?'<p>Quantity '+l.qty+'</p>':"")+'</div></div>';}).join("");
  if(checkout)return lines+'<div class="row" style="margin-top:16px"><span>Subtotal</span><strong>'+money(cartTotal())+' USD</strong></div><p style="font-size:13px;color:#595959">Free shipping. Taxes calculated at checkout.</p>';
- return '<div data-lines'+(quiet?' class="quiet"':'')+'>'+lines+'<div class="bottom"><div class="row" role="status">Subtotal <strong>'+money(cartTotal())+' USD</strong></div>'
+ return '<div data-lines'+(quiet?' class="quiet"':'')+'>'+lines+cartSuggestHTML()+'<div class="bottom"><div class="row" role="status">Subtotal <strong>'+money(cartTotal())+' USD</strong></div>'
  +'<p>Shipping and applicable taxes calculated at checkout.</p>'
  +'<button type="button" class="black" data-act="checkout" style="background:#111;color:#fff">Checkout '+icon("right")+'</button></div></div>';
 }
@@ -1420,17 +1500,18 @@ function footerHTML(){
  +'<div class="row"><span>© CÉNTE '+new Date().getFullYear()+'</span><a href="#" data-act="top">Back to top ↑</a></div></footer>';
 }
 function dialogsHTML(){
- return '<dialog id="Menu" aria-label="Menu"><div class="npMenu">'
- +'<div class="npTop"><button type="button" data-close aria-label="Close menu" class="npClose">×</button><a class="npLogo" href="#" data-act="home">'+LOGO+'</a>'
- +'<div class="npIcons"><button type="button" data-act="open" data-dialog="Search" aria-label="Search">'+icon("search")+'</button>'
- +'<a href="#" data-act="info" data-page="account" aria-label="Account">'+icon("account")+'</a>'
- +'<a href="#" data-act="wishlist" aria-label="Wishlist">'+icon("heart")+'</a>'
- +'<a href="#" data-act="open" data-dialog="Bag" aria-label="Shopping bag">'+icon("bag")+'</a></div></div>'
- +'<form class="npSearch" id="menuSearch"><input type="search" name="q" placeholder="Type to Search" aria-label="Search"></form>'
- +'<nav class="npBig" aria-label="Menu"><a href="#" data-act="coll" data-coll="new-arrivals">New Arrivals</a><a href="#" data-act="coll" data-coll="best-sellers">Best Sellers</a><a href="#" data-act="coll" data-coll="matching-sets">Matching Sets</a><a href="#" data-act="coll" data-coll="shop-all">Shop All<sup>New</sup></a></nav>'
- +'<nav class="npRows" aria-label="Categories"><a href="#" data-act="coll" data-coll="clothing">Clothing<span>→</span></a><a href="#" data-act="coll" data-coll="accessories">Accessories<span>→</span></a><a href="#" data-act="collections">Collections<span>→</span></a></nav>'
- +'<nav class="npRows npBottom" aria-label="More"><a href="#" data-act="anchor" data-to="journal">Universe<span>→</span></a><a href="#" data-act="info" data-page="size-guide">Size Guide<span>→</span></a><a href="#" data-act="info" data-page="contact">Support<span>→</span></a></nav>'
- +'</div></dialog>'
+ return '<dialog id="Menu" aria-label="Menu"><div class="giantMenu">'
+ +'<div class="giantStrip">'+img("r5","CÉNTE charcoal set","","50% 18%",true)+img(MEDIA[5].main,"CÉNTE cap","","50% 35%")+img("r11","CÉNTE look","","50% 30%")+'</div>'
+ +'<div class="giantHead"><span>Menu</span><button type="button" data-close aria-label="Close menu">'+icon("close")+'</button></div>'
+ +'<form class="giantSearch" id="menuSearch" role="search">'+icon("search")+'<input type="search" name="q" placeholder="Search products" aria-label="Search products" autocomplete="off"></form>'
+ +'<nav class="giantNav" aria-label="Menu">'
+ +'<a href="#" data-act="coll" data-coll="clothing">Clothing<i>→</i></a>'
+ +'<a href="#" data-act="coll" data-coll="accessories">Accessories<i>→</i></a>'
+ +'<a href="#" data-act="collections">Collections<i>→</i></a>'
+ +'<a href="#" data-act="anchor" data-to="journal">Universe<i>→</i></a>'
+ +'<a class="grey" href="#" data-act="info" data-page="size-guide">Size Guide<i>→</i></a>'
+ +'<a class="grey" href="#" data-act="info" data-page="contact">Support<i>→</i></a>'
+ +'</nav></div></dialog>'
  +'<dialog id="Search" aria-label="Search"><div class="npSearchPage">'
  +'<div class="npSearchTop"><button type="button" data-close aria-label="Back" class="npBack">←</button><form id="searchForm" role="search"><input name="q" type="search" placeholder="Type to Search" aria-label="Search products" autocomplete="off"></form>'
  +'<a href="#" data-act="open" data-dialog="Bag" aria-label="Shopping bag">'+icon("bag")+'</a></div>'
@@ -1701,21 +1782,34 @@ document.addEventListener("click",function(e){
  else if(act==="quick"){var qi=+el.dataset.i,p=PRODUCTS[qi];
    state.quick={i:qi,color:el.dataset.color||p.colors[0][0],size:p.sizes.length===1?p.sizes[0]:"",qty:1};
    openDialog("Quick");refreshBuy();}
- else if(act==="set"){var s=SETS[+el.dataset.i],d=document.getElementById("Set");
-   d.innerHTML='<div class="drawer"><div class="drawerHead"><h3>'+esc(s.title)+'</h3><button type="button" data-close aria-label="Close">'+icon("close")+'</button></div>'
-   +'<form class="scroll" id="setForm">'+s.pieces.map(function(pi,idx){var pp=PRODUCTS[pi];
-     var opts=[];pp.colors.forEach(function(c){pp.sizes.forEach(function(z){opts.push(c[0]+" / "+z);});});
-     return '<div class="setPiece"><div class="row">'+img(MEDIA[pi].main,pp.name)+'<a href="#" data-act="product" data-i="'+pi+'" style="flex:1">'+esc(pp.name)+'</a><span>'+money(pp.price)+'</span></div>'
-     +'<select required data-piece="'+pi+'" aria-label="'+esc(pp.name)+'"><option value="">Choose variant</option>'
-     +opts.map(function(o){return '<option value="'+esc(o)+'">'+esc(o)+' · '+money(pp.price)+'</option>';}).join("")+'</select></div>';}).join("")
-   +'<button type="submit" class="black" style="background:#111;color:#fff">Add set to bag</button><p class="err" role="alert"></p></form></div>';
+ else if(act==="set"){var setIdx=+el.dataset.i,s=SETS[setIdx],d=document.getElementById("Set");
+   var setTotal=s.pieces.reduce(function(sum,pi){return sum+PRODUCTS[pi].price;},0);
+   var colourLabel=function(pi,pp){if(s.title==="Charcoal Set"&&pi===3)return "Charcoal pinstripe";if(s.title==="Charcoal Set"&&pi===5)return "Cream / Black";return pp.colors[0][0];};
+   var chipSizes=function(pp){if(pp.sizes.length===1)return pp.sizes;return pp.sizes.filter(function(z){return z!=="XS"&&z!=="36";});};
+   var defaultSize=function(pp,sizes){if(sizes.indexOf("M")>=0)return "M";if(sizes.indexOf("30")>=0)return "30";return sizes[0];};
+   d.innerHTML='<div class="setDrawer"><form id="setForm">'
+   +'<div class="setHero">'+img(s.photo,s.title,"","50% 18%",true)
+   +'<button type="button" class="setHeroClose" data-close aria-label="Close">'+icon("close")+'</button>'
+   +'<div class="setHeroText"><span class="setEyebrow">Matching Set — '+String(setIdx+1).padStart(2,"0")+'</span><h3>'+esc(s.title)+'</h3></div></div>'
+   +'<div class="setBody">'+s.pieces.map(function(pi,idx){var pp=PRODUCTS[pi],sizes=chipSizes(pp),def=defaultSize(pp,sizes);
+     return '<article class="setCard">'+img(MEDIA[pi].main,pp.name)
+     +'<div class="setCardMain"><div class="setNum">'+String(idx+1).padStart(2,"0")+'</div>'
+     +'<div class="setNameRow"><h4>'+esc(pp.name)+'</h4><span>'+money(pp.price)+'</span></div>'
+     +'<div class="setChips" role="group" aria-label="'+esc(pp.name)+' size">'
+     +sizes.map(function(z){var label=z==="One Size"?"OS":z;return '<button type="button" class="setChip" data-piece="'+pi+'" data-size="'+esc(z)+'" aria-pressed="'+(z===def)+'">'+esc(label)+'</button>';}).join("")
+     +'</div><div class="setColour">'+esc(colourLabel(pi,pp))+'</div></div></article>';}).join("")
+   +'<div class="setTotal"><span>Total</span><strong>$'+setTotal+'</strong></div>'
+   +'<button type="submit" class="setAdd">Add set to bag &nbsp;—&nbsp; $'+setTotal+'</button><p class="err" role="alert"></p>'
+   +'</div></form></div>';
    openDialog("Set");
+   d.querySelectorAll(".setChip").forEach(function(chip){chip.addEventListener("click",function(){
+     d.querySelectorAll('.setChip[data-piece="'+chip.dataset.piece+'"]').forEach(function(c){c.setAttribute("aria-pressed",c===chip);});
+     var err=d.querySelector(".err");if(err)err.textContent="";});});
    document.getElementById("setForm").addEventListener("submit",function(ev){ev.preventDefault();
-     var sels=d.querySelectorAll("select"),ok=true;
-     sels.forEach(function(sel){if(!sel.value)ok=false;});
-     if(!ok){d.querySelector(".err").textContent="Choose a variant for every piece.";return;}
-     sels.forEach(function(sel){var parts=sel.value.split(" / ");
-       addToBag(+sel.dataset.piece,{color:parts[0],size:parts[1],qty:1},false);});
+     var chosen=s.pieces.map(function(pi){return d.querySelector('.setChip[data-piece="'+pi+'"][aria-pressed="true"]');});
+     if(chosen.some(function(c){return !c;})){d.querySelector(".err").textContent="Choose a size for every piece.";return;}
+     chosen.forEach(function(chip){var pi=+chip.dataset.piece;
+       addToBag(pi,{color:PRODUCTS[pi].colors[0][0],size:chip.dataset.size,qty:1},false);});
      openDialog("Bag");});}
  else if(act==="story"){var st=STORIES[+el.dataset.i],sd=document.getElementById("Story");
    sd.innerHTML='<div class="drawer"><div class="drawerHead"><h3>Inside CÉNTE.</h3><button type="button" data-close aria-label="Close">'+icon("close")+'</button></div>'
@@ -1769,6 +1863,10 @@ document.addEventListener("click",function(e){
  else if(act==="cart-remove"){state.cart.splice(+el.dataset.idx,1);
    document.querySelector("[data-bag-content]").innerHTML=cartLinesHTML(false,true);
    var c2=document.querySelector("[data-count]");if(c2)c2.textContent="("+cartCount()+")";}
+ else if(act==="cart-suggest"){var si=+el.dataset.i,sp=PRODUCTS[si];
+   var ssize=sp.sizes.indexOf("M")>=0?"M":(sp.sizes.indexOf("30")>=0?"30":sp.sizes[0]);
+   addToBag(si,{color:sp.colors[0][0],size:ssize,qty:1},false);
+   document.querySelector("[data-bag-content]").innerHTML=cartLinesHTML(false,true);}
  else if(act==="checkout"){go("checkout");}
  else if(act==="search-q"){var input=document.querySelector("#Search input[name=q]");
    input.value=el.dataset.q.replace("Matching Sets","");
