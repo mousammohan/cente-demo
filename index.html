@@ -1009,6 +1009,65 @@ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px
 .tile .model{background:var(--tile)}
 .setPiece img{aspect-ratio:2/3;height:auto}
 @media(min-width:761px){.setRail{grid-template-columns:repeat(4,minmax(0,1fr))}.matching .head,.setRail{width:min(100%,max(92vw,128svh))}}
+
+/* cart drawer redesign 27 Dec: premium minimal black/white, #Bag only */
+#Bag{width:min(440px,100vw);box-shadow:-24px 0 60px #00000014}
+#Bag::backdrop{background:#11111159;backdrop-filter:blur(2px)}
+#Bag .drawer{--pad:28px;background:#fff}
+#Bag .drawerHead{padding:26px var(--pad) 20px;border-bottom:1px solid #111}
+#Bag .drawerHead h3{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+#Bag .drawerHead button{width:38px;height:38px;border:1px solid #111;border-radius:50%;transition:background .2s,color .2s}
+#Bag .drawerHead button:hover{background:#111;color:#fff}
+#Bag .scroll{padding:6px var(--pad) 0}
+#Bag .bagLine{grid-template-columns:96px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid #e5e5e5;align-items:start}
+#Bag .bagLine>a{background:#f3f3f3;overflow:hidden}
+#Bag .bagLine img{height:120px;width:96px;object-fit:cover}
+#Bag .bagLine .row{font-size:13px}
+#Bag .bagLine .row>a{font-weight:600;letter-spacing:.02em;text-transform:uppercase}
+#Bag .bagLine .row>span{font-weight:600;white-space:nowrap}
+#Bag .bagLine p{margin:6px 0 14px;font-size:12px;color:#777;letter-spacing:.04em;text-transform:uppercase}
+#Bag .counter{border:1px solid #111;border-radius:999px;overflow:hidden}
+#Bag .counter button{width:34px;height:34px;font-size:15px}
+#Bag .counter button:hover{background:#111;color:#fff}
+#Bag .counter span{min-width:20px;text-align:center;font-size:13px;font-weight:600}
+#Bag .bagLine .under{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#777;text-underline-offset:4px}
+#Bag .bagLine .under:hover{color:#111}
+#Bag .bottom{position:sticky;bottom:0;background:#fff;margin:0 calc(var(--pad)*-1);padding:22px var(--pad) max(24px,env(safe-area-inset-bottom));border-top:1px solid #111}
+#Bag .bottom .row{font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+#Bag .bottom .row strong{font-size:16px;letter-spacing:0}
+#Bag .bottom p{margin:8px 0 18px;font-size:12px;color:#777}
+#Bag .bottom button.black{width:100%;height:56px;background:#111!important;color:#fff;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;transition:opacity .2s,transform .2s}
+#Bag .bottom button.black:hover{opacity:.85}
+#Bag .bottom button.black:active{transform:scale(.99)}
+#Bag .empty{padding:64px 0;text-align:center}
+#Bag .empty h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px}
+@media(max-width:760px){#Bag .drawer{--pad:20px}#Bag .bagLine{grid-template-columns:84px 1fr;gap:14px}#Bag .bagLine img{width:84px;height:105px}}
+
+/* iOS input zoom fix 27 Dec: inputs >=16px so Safari does not zoom on focus */
+.npSearch input,.npSearchTop input,.fields input,.filters input,select,textarea,.newsletter input[type=email]{font-size:16px}
+
+/* compact boxes + text 27 Dec: premium proportion, mobile first */
+.npSearch input,.npSearchTop input{font-size:16px!important}
+#Filters .filtersHead h3{font-size:22px}
+#Filters .fLabel,#Filters .filters details.fGroup summary{font-size:14px}
+#Filters .sizeGrid{gap:8px}
+#Filters .filters label.sizeBox{height:46px;font-size:13px}
+#Filters .filters label.checkRow{font-size:14px;min-height:38px;padding:7px 0}
+#Filters .checkCount{font-size:13px}
+#Filters .oosToggle button{min-width:64px;height:36px;font-size:13px;padding:0 14px}
+#Filters .filters select{height:44px;font-size:16px}
+@media(max-width:760px){
+ body{font-size:13px}
+ .catalogTitle h1{font-size:24px!important}
+ .meta{font-size:13px;padding:9px 10px 2px}
+ .menuNav a{font-size:26px!important;padding:9px 0!important}
+ .pdpInfo h1,.productInfo h1{font-size:22px!important}
+ .sizes button{height:46px;font-size:13px}
+ .opts button{min-height:42px;font-size:13px}
+ #Filters .drawer{--pad:18px}
+ #Filters .filters label.sizeBox{height:44px}
+ .drawerHead h3{font-size:20px}
+}
 </style>
 </head>
 <body>
@@ -1098,7 +1157,7 @@ function card(i,studio){
  return '<article class="card"><div class="tile"><a href="#" data-act="product" data-i="'+i+'" aria-label="'+esc(p.name)+'">'
  +img(first,p.name,"pack")+img(second,"","model")+'</a>'
  +(p.soldOut?'<span class="newtag">Sold out</span>':'<span class="newin">New In</span>')+heartBtn(i)
- +'<button type="button" class="quick" data-act="quick" data-i="'+i+'">Quick add +</button></div>'
+ +'</div>'
  +'<div class="meta"><a href="#" data-act="product" data-i="'+i+'">'+esc(p.name)+'<span>'+money(p.price)+'</span></a>'
  +'<button type="button" aria-label="Quick view '+esc(p.name)+'" data-act="quick" data-i="'+i+'">'+icon("plus")+'</button></div>'
  +'<div class="swatch">'+sw+'</div></article>';
@@ -1112,7 +1171,7 @@ function homeHTML(){
  var hero='<section id="hero" aria-label="Campaign"><div class="heroBg">'+slides.map(function(s,i){
    return '<picture class="'+(i===state.hero?"active":"")+'" style="--framing:'+s[3]+';--portrait:'+s[4]+'"><img src="'+ASSET(s[1])+'\" alt="'+esc(s[0])+' — CÉNTE campaign" '+(i===0?'fetchpriority="high"':'loading="lazy"')+' decoding="async"></picture>';}).join("")
   +'</div><div aria-live="polite">'+slides.map(function(s,i){
-   return '<div class="campaign" data-slide '+(i===state.hero?"":"hidden")+'><h1>'+esc(s[0])+'</h1><div class="hero-actions"><a href="#" data-act="coll" data-coll="'+s[3]+'">Shop Now</a><a href="#" data-act="collections">Collection</a></div></div>';}).join("")
+   return '<div class="campaign" data-slide '+(i===state.hero?"":"hidden")+'><h1>'+esc(s[0])+'</h1><div class="hero-actions"><a href="#" data-act="coll" data-coll="'+s[2]+'">Shop Now</a><a href="#" data-act="collections">Collection</a></div></div>';}).join("")
   +'</div><div class="controls"><button class="rotation" type="button" data-act="rotation" aria-label="Pause slideshow"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path class="pause-symbol" d="M2 1h3v10H2zM7 1h3v10H7z"/><path class="play-symbol" d="M2 1l9 5-9 5Z"/></svg></button><div class="ticks">'+slides.map(function(s,i){return '<button type="button" data-act="hero-go" data-i="'+i+'" aria-pressed="'+(i===state.hero)+'" aria-label="'+esc(s[0])+'"></button>';}).join("")+'</div>'+arrows("slide")+'</div></section>';
  var cats=[["Hoodies & Sweatshirts","hoodies","r6a","50% 30%"],["T-Shirts","t-shirts","r8","50% 34%"],["Trousers","trousers","r12b","50% 40%"],["Accessories","accessories","r2a","50% 42%"]];
  var categories='<div class="categories">'+cats.map(function(c){
