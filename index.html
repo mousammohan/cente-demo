@@ -1265,7 +1265,7 @@ function cartLinesHTML(checkout,quiet){
  if(!state.cart.length)return '<div class="empty"><h3>Your bag is empty</h3><a href="#" class="black" data-act="coll" data-coll="shop-all">Shop now</a></div>';
  var lines=state.cart.map(function(l,idx){var p=PRODUCTS[l.i];
   var just=state.lastAdded===(l.i+'|'+l.color+'|'+l.size);
-  +'<div class="bagLine'+(just?' just-added':'')+'" style="--delay:'+(idx*65)+'ms"><a href="#" data-act="product" data-i="'+l.i+'">'+img(MEDIA[l.i].main,p.name)+'</a><div>'
+  return '<div class="bagLine'+(just?' just-added':'')+'" style="--delay:'+(idx*65)+'ms"><a href="#" data-act="product" data-i="'+l.i+'">'+img(MEDIA[l.i].main,p.name)+'</a><div>'
   +'<div class="row"><a href="#" data-act="product" data-i="'+l.i+'">'+esc(p.name)+'</a><span>'+money(p.price*l.qty)+'</span></div>'
   +'<p>'+esc(l.color)+' / '+esc(l.size)+'</p>'
   +(checkout?"":'<div class="row"><div class="counter"><button type="button" aria-label="Decrease quantity" data-act="cart-qty" data-idx="'+idx+'" data-d="-1">−</button><span>'+l.qty+'</span><button type="button" aria-label="Increase quantity" data-act="cart-qty" data-idx="'+idx+'" data-d="1">+</button></div><a class="under" href="#" data-act="cart-remove" data-idx="'+idx+'">Remove</a></div>')
