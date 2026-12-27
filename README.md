@@ -1,3 +1,25 @@
+# CÉNTE — Premium Clothing E-commerce Demo
+
+## Project overview
+Interactive storefront demo for CÉNTE, a new clothing brand. The problem: a pre-launch brand needs a store that looks premium and actually works — browse, filter, search, bag — before committing to a full Shopify build.
+
+## Features
+- Campaign hero, collections, matching sets and product pages
+- Filters, search, size selection and cart drawer with suggestions
+- Wishlist and guest checkout flow (demo — no payments processed)
+- Mobile and desktop responsive, no sideways scroll, no iOS input zoom
+
+## Tech stack
+HTML, CSS, JavaScript (self-contained `index.html` for GitHub Pages). Source edition: Next.js / TypeScript — see "Edit and rebuild" below.
+
+## Installation / setup
+Open `index.html` in a browser, or serve the folder: `python3 -m http.server 8000`.
+
+## Live demo
+[https://mousammohan.github.io/cente-demo/](https://mousammohan.github.io/cente-demo/)
+
+---
+
 # CÉNTE • Beyond the Ordinary
 
 ## Publish from an iPhone
