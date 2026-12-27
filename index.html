@@ -43,10 +43,10 @@ dialog{position:fixed;margin-left:auto;max-height:100dvh;height:100dvh;max-width
 @media(max-width:760px){
  :root{--edge:15px;--gap:3px;--bar:26px}
  body{font-size:13px}.tools{gap:9px}.tools svg{width:19px;height:19px}.brand{width:104px}.head{padding:29px var(--edge) 16px;gap:10px}.head small{display:block;font-size:11px;margin:6px 0 0}.head>.row{font-size:11px;gap:9px;flex-shrink:0}.head>.row button{gap:4px}.head>.row svg{width:18px}.head .arrows{gap:5px}.head .arrows button{width:23px}.cta{font-size:11px;gap:8px;padding-bottom:3px;letter-spacing:-.01em}.cta svg{width:16px}h2{font-size:clamp(20px,5.7vw,28px)}h3{font-size:21px}
- #hero{height:95svh;min-height:500px}.controls{bottom:1.6%;left:0;right:0;justify-content:center;font-size:10px;gap:8px}.controls .arrows{display:none}.ticks{width:78px}.ticks button:before{height:1.5px}.heroBg img{object-position:50% 25%}
+ #hero{height:95svh;min-height:500px}.controls{bottom:1.6%;left:0;right:0;justify-content:center;font-size:11px;gap:8px}.controls .arrows{display:none}.ticks{width:78px}.ticks button:before{height:1.5px}.heroBg img{object-position:50% 25%}
  .categories span,.editor>span{padding:13px 10px;gap:5px;font-size:clamp(10px,2.78vw,13px)}.editor>span svg{width:15px;flex:none}.meta{font-size:12px;padding:7px 8px 0;letter-spacing:-.035em}.meta button{min-width:30px;height:33px;margin-right:-5px}.card .swatch{padding-left:2px}.tile .heart{top:1px;right:0}.tile .heart svg{width:17px}.grid{row-gap:15px}.split{grid-template-columns:1fr;margin-top:20px}.split a{height:71svh;min-height:390px;padding:22px var(--edge)}.split h2{margin-bottom:7px}
  .look{display:block}.outfit{aspect-ratio:2/3}.outfit img{object-fit:cover}.mini{width:90%;margin:20px 0}.mini .focus img{height:190px}.spot{width:25px;height:25px}.universe{grid-template-columns:1fr}.universe img,.universe a:nth-child(even) img{height:83vw}.universe small{margin-top:10px}.story{grid-template-columns:1fr}.story>div{padding:32px var(--edge)}.story h1{margin-top:21px}.story p{font-size:15px}
- footer{margin-top:33px}.newsletter,.footerLinks{display:block;padding:26px 0}.newsletter form{width:100%}.newsletter p{font-size:14px}.footerLinks summary,.footerLinks>button{display:flex;justify-content:space-between;align-items:center;width:100%;height:48px}.footerLinks summary:after{content:'+';font-size:20px}.footerLinks details[open] summary:after{content:'−'}.footerLinks details{border-bottom:1px solid var(--rule)}.footerLinks details div{margin-bottom:20px}.footerLinks>button{justify-content:flex-start}footer>.row{font-size:10px}
+ footer{margin-top:33px}.newsletter,.footerLinks{display:block;padding:26px 0}.newsletter form{width:100%}.newsletter p{font-size:14px}.footerLinks summary,.footerLinks>button{display:flex;justify-content:space-between;align-items:center;width:100%;height:48px}.footerLinks summary:after{content:'+';font-size:20px}.footerLinks details[open] summary:after{content:'−'}.footerLinks details{border-bottom:1px solid var(--rule)}.footerLinks details div{margin-bottom:20px}.footerLinks>button{justify-content:flex-start}footer>.row{font-size:11px}
  .strip{font-size:12px;gap:17px;padding-block:12px}.strip+.head{padding-top:20px;padding-bottom:13px}.filterbar{font-size:12px;padding-bottom:14px}.detailPage{display:block}.gallery{display:flex;scroll-snap-type:x mandatory;overflow:auto;gap:0;scrollbar-width:none}.gallery button{min-width:100%;height:min(125vw,66svh);scroll-snap-align:start}.galleryProgress{display:block;height:24px;color:#666;font-size:11px;text-align:center;background:linear-gradient(#ddd 2px,#fff 2px)}.galleryProgress i{width:16.666667%;margin-bottom:8px;transition:transform .35s var(--ease)}.detailPage aside{position:static;padding:0 var(--edge)}.detailPage aside>button{display:none}.buy{margin:4px 0}.buy p{font-size:14px;margin:11px 0}.buy:not(.compact) .action{position:fixed;z-index:10;bottom:0;left:0;right:0;background:white;padding:10px var(--edge) max(10px,env(safe-area-inset-bottom));border-top:1px solid #eee}body:has(.detailPage){padding-bottom:84px}.action .black{height:48px}.buy small{font-size:11px}.large button{width:54px;height:60px}.sizeHead{margin:15px 0 10px}
  dialog{width:100vw}.drawer{--pad:16px}.drawerHead{padding-block:12px}.sheet{height:auto;max-height:90dvh;margin-top:auto;animation-name:lift}.sheet .drawer{height:auto;max-height:90dvh}.sheet.exit{animation-name:down}.sheet .scroll{flex:auto}.searchModal{height:100dvh}.searching>div{display:flex;flex-direction:column-reverse;gap:24px}.searching form{margin:0 0 12px}.suggest{font-size:13px}.suggest img{width:49px}.summaryImg{height:20vh}.bagLine{gap:10px}.bagLine .row{gap:5px}.bagLine .under{font-size:11px}.collectionShots{display:flex;overflow:auto}.collectionShots a{min-width:70%}
 }
@@ -179,7 +179,7 @@ dialog{position:fixed;margin-left:auto;max-height:100dvh;height:100dvh;max-width
  .feed .card:nth-child(-n+4) .swatch{display:none}
  .feed .tile .heart{top:0;right:0;width:34px;height:34px}
  .feed .tile .heart svg{width:14px;stroke-width:1.4}
- .newtag{left:8px;top:8px;font-size:9px;padding:5px 9px}
+ .newtag{left:8px;top:8px;font-size:11px;padding:5px 9px}
  .campaignInsert img{height:auto;aspect-ratio:2/3}
  .editorialTab{display:block}
  .editorialTab a{aspect-ratio:4/5}
@@ -630,9 +630,9 @@ dialog:not(#Bag):not(#Quick):not(#Filters):not(#Zoom)::backdrop{background:#fff!
 .catalogTitle h1 .term{font-weight:400;color:#555}
 .wrap.searching{padding:calc(var(--bar) + var(--nav) + 14px) var(--edge) 0;background:#fff}
 .wrap.searching form{display:flex;align-items:center;gap:10px;border:1px solid #e5e5e5;border-radius:999px;padding:0 16px;height:44px}
-.wrap.searching input{flex:1;border:0;outline:0;font-size:15px;background:#fff;color:#111}
+.wrap.searching input{flex:1;border:0;outline:0;font-size:16px;background:#fff;color:#111}
 .wrap.searching button svg{width:18px;height:18px}
-@media(max-width:900px){.grid.feed.dense{grid-template-columns:repeat(3,minmax(0,1fr))!important}.grid.feed.dense .meta{font-size:10px;padding:5px 4px 0}.grid.feed.dense .swatch{display:none}
+@media(max-width:900px){.grid.feed.dense{grid-template-columns:repeat(3,minmax(0,1fr))!important}.grid.feed.dense .meta{font-size:11px;padding:5px 4px 0}.grid.feed.dense .swatch{display:none}
 .catalogue .quick{display:block!important;transform:none;background:#111;color:#fff;font-size:11px;padding:9px 0;text-align:center;width:auto;left:8px;right:8px;bottom:8px;border-radius:999px}
 .catalogue .tile .heart{color:#111;filter:none}}
 /* premium search fonts + results pill */
@@ -729,7 +729,7 @@ picture.cente-art img{width:100%;height:100%}
 #Filters .filters label.priceField:focus-within{border-color:#111}
 #Filters .filters .priceLabel{font-size:13px;font-weight:500;color:#666;flex:none}
 #Filters .filters .pricePrefix{font-size:14px;color:#999;flex:none}
-#Filters .filters .priceField input[type=number]{flex:1;min-width:0;width:auto;height:auto;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;font-size:15px;color:#111;outline:none;-moz-appearance:textfield;appearance:textfield}
+#Filters .filters .priceField input[type=number]{flex:1;min-width:0;width:auto;height:auto;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;font-size:16px;color:#111;outline:none;-moz-appearance:textfield;appearance:textfield}
 #Filters .filters .priceField input[type=number]::-webkit-outer-spin-button,#Filters .filters .priceField input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 #Filters .filters .priceField input::placeholder{color:#bbb}
 
@@ -1079,7 +1079,7 @@ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px
 .setHeroClose{position:absolute;z-index:2;top:16px;right:16px;width:42px;height:42px;border-radius:50%;background:#fff;color:#111;box-shadow:0 4px 18px #0003}
 .setHeroClose svg{width:19px;height:19px}
 .setHeroText{position:absolute;z-index:1;left:20px;right:20px;bottom:18px;color:#fff}
-.setEyebrow{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:6px 12px;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin-bottom:9px}
+.setEyebrow{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin-bottom:9px}
 .setHeroText h3{font-size:clamp(30px,8vw,40px);font-weight:800;letter-spacing:-.045em;line-height:.95;text-transform:uppercase}
 .setBody{padding:18px 18px max(22px,env(safe-area-inset-bottom))}
 .setCard{display:grid;grid-template-columns:92px 1fr;gap:15px;background:#fff;border-radius:18px;padding:14px;margin-bottom:14px;box-shadow:0 1px 0 #00000008}
@@ -1143,6 +1143,34 @@ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px
 .giantStrip img{min-height:0;height:100%;max-height:100%}
 .setChip{height:38px;min-width:44px}
 #Bag .cartSuggestAdd{height:42px}
+</style>
+<meta property="og:title" content="CÉNTE — Beyond the Ordinary">
+<meta property="og:description" content="Heavyweight essentials, matching sets and everyday pieces.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mousammohan.github.io/cente-demo/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff">
+<style id="unslop-fix">
+/* Reel rules + overflow/zoom root fix 27 Dec */
+html,body{overflow-x:clip!important;max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{position:relative}
+img,video{max-width:100%}
+dialog,#Menu,#Search,.searchModal,.zoom{width:min(460px,100%)!important;max-width:100%!important}
+#Menu,#Search,.searchModal,.zoom{width:100%!important}
+#Bag{width:min(440px,100%)!important}#Set{width:min(460px,100%)!important}
+@media(max-width:760px){#Set{width:100%!important}}
+.bar{overflow:hidden!important}.marquee{will-change:transform}
+button,.cta,.black,.pill{white-space:nowrap}
+:focus-visible{outline:2px solid #111!important;outline-offset:2px}
+.fields input:focus-visible,.fields select:focus-visible,.giantSearch input:focus-visible,.npSearch input:focus-visible,.npSearchTop input:focus-visible{outline:2px solid #111!important;outline-offset:1px}
+input,select,textarea{font-variant-numeric:tabular-nums slashed-zero}
+small{color:#595959}
+::placeholder{color:#6b6b6b!important;opacity:1}
+@media(max-width:820px){
+ input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important;transform:none!important}
+ .wrap.searching input,#Filters .filters .priceField input[type=number],.fields input,.fields select{font-size:16px!important}
+}
+@media(prefers-reduced-motion:reduce){.marquee{animation:none!important}}
 </style>
 </head>
 <body>
